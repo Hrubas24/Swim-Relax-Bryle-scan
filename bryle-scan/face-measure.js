@@ -312,6 +312,7 @@ export const FaceMeasureExtension = {
       <style>
         .fm-card { font: inherit; display: grid; gap: 8px; min-width: 220px; }
         .fm-card p { margin: 0; font-size: 14px; }
+        .fm-card a { color: #0a7ea4; text-decoration: underline; }
         .fm-card button { font: inherit; font-weight: 600; padding: 10px 14px; border-radius: 8px;
           border: 1px solid #0a7ea4; cursor: pointer; }
         .fm-card .fm-go { background: #0a7ea4; color: #fff; }
@@ -321,7 +322,7 @@ export const FaceMeasureExtension = {
         .fm-card .fm-msg:empty { display: none; }
       </style>
       <div class="fm-card">
-        <p>Měření trvá pár vteřin. Obraz z kamery zůstává ve vašem zařízení.</p>
+        <p>Měření trvá pár vteřin. Obraz z kamery zůstává ve vašem zařízení a nikam se neukládá ani neodesílá. Používáme jen rozměry obličeje pro doporučení velikosti brýlí, nikoho jimi neidentifikujeme. Více v <a href="https://www.swim-relax.cz/ochrana-osobnich-udaju/" target="_blank" rel="noopener">Zásadách ochrany osobních údajů</a>.</p>
         <button type="button" class="fm-go">Spustit měření</button>
         <button type="button" class="fm-skip">Vybrat bez měření</button>
         <p class="fm-msg"></p>
